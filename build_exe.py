@@ -37,7 +37,7 @@ def retire_existing_exe(exe):
     return previous
 
 DESKTOP = Path(__file__).resolve().parent
-ROOT = DESKTOP.parent
+ROOT = DESKTOP
 ASSETS = DESKTOP / "assets"
 ICON = ASSETS / "icon.ico"
 
